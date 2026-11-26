@@ -7,40 +7,40 @@ Welcome to my [homepage](https://pkun.life).
 
 ![](https://komarev.com/ghpvc/?username=pppppkun)
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C447%20hrs%201%20min-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C450%20hrs%2042%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-71%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-74%20hrs%2030%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 290.4 kB Used in GitHub's Storage 
+> 📦 291.3 kB Used in GitHub's Storage 
  > 
-> 🏆 363 Contributions in the Year 2026
+> 🏆 367 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 29 Public Repositories 
  > 
-> 🔑 31 Private Repositories 
+> 🔑 32 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                442 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
-🌆 Daytime                987 commits         ██████████░░░░░░░░░░░░░░░   38.02 % 
-🌃 Evening                912 commits         █████████░░░░░░░░░░░░░░░░   35.13 % 
-🌙 Night                  255 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
+🌞 Morning                442 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.01 % 
+🌆 Daytime                987 commits         █████████░░░░░░░░░░░░░░░░   37.98 % 
+🌃 Evening                912 commits         █████████░░░░░░░░░░░░░░░░   35.09 % 
+🌙 Night                  258 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   300 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
-Tuesday                  334 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
-Wednesday                390 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
-Thursday                 304 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.71 % 
-Friday                   431 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
-Saturday                 406 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.64 % 
-Sunday                   431 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
+Monday                   300 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
+Tuesday                  334 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
+Wednesday                390 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
+Thursday                 306 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
+Friday                   432 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.62 % 
+Saturday                 406 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+Sunday                   431 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
 ```
 
 
@@ -50,51 +50,50 @@ Sunday                   431 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 44 mins             █████████████████░░░░░░░░   66.71 % 
-Other                    11 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.55 % 
-YAML                     6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.44 % 
-Astro                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
-Docker                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
+TeX                      1 hr 57 mins        █████████████████████░░░░   82.15 % 
+BibTeX                   9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+Markdown                 9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
+Other                    7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
 
 🔥 Editors: 
-VS Code                  50 mins             ███████████████████░░░░░░   75.07 % 
-Codex Vscode             16 mins             ██████░░░░░░░░░░░░░░░░░░░   24.93 % 
+VS Code                  2 hrs 7 mins        ██████████████████████░░░   89.14 % 
+Codex Vscode             15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.86 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 36 mins (54.19%)
+⏱ AI Coding Time: 2 hrs 21 mins (98.95%)
 
-✍️ 112 lines written by AI, 12 lines written by hand (90.32% AI-written)
+✍️ 423 lines written by AI, 1 lines written by hand (99.76% AI-written)
 
-🔤 332,722 Input Tokens, 47,400 Output Tokens
+🔤 1,051,441 Input Tokens, 190,173 Output Tokens
 
-💵 $10.09 Estimated AI Cost This Week
+💵 $64.62 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 9 AI Prompts
+🧠 7 AI Sessions, 58 AI Prompts
 
-GPT                      113 lines           █████████████████████████   100.00 % 
+GPT                      505 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 90.32% of written lines came from AI
-📝 Concise Prompter — average 154 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 11.72% of changed lines were hand-edited
+🤖 AI-Driven — 99.76% of written lines came from AI
+📝 Concise Prompter — average 93 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 1.94% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   27 repos            █████████░░░░░░░░░░░░░░░░   35.53 % 
-TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
-TeX                      2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
-Vue                      2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
-Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+Python                   27 repos            █████████░░░░░░░░░░░░░░░░   35.06 % 
+TeX                      3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
+TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
+Vue                      2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
+Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
 ```
 
 
 
 
- Last Updated on 31/10/2026 21:51:12 UTC
+ Last Updated on 26/11/2026 17:34:31 UTC
 <!--END_SECTION:waka-->
