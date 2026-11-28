@@ -50,35 +50,35 @@ Sunday                   431 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TeX                      1 hr 59 mins        ████████████████████████░   95.49 % 
-BibTeX                   4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
+TeX                      1 hr 51 mins        ████████████████████████░   96.57 % 
+BibTeX                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
 
 🔥 Editors: 
-VS Code                  1 hr 51 mins        ██████████████████████░░░   89.31 % 
-Codex Vscode             13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
+VS Code                  1 hr 41 mins        ██████████████████████░░░   88.40 % 
+Codex Vscode             13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 3 mins (98.78%)
+⏱ AI Coding Time: 1 hr 53 mins (98.68%)
 
-✍️ 417 lines written by AI, 1 lines written by hand (99.76% AI-written)
+✍️ 311 lines written by AI, 1 lines written by hand (99.68% AI-written)
 
-🔤 1,316,704 Input Tokens, 180,273 Output Tokens
+🔤 953,571 Input Tokens, 162,059 Output Tokens
 
-💵 $8.83 Estimated AI Cost This Week
+💵 $7.76 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 58 AI Prompts
+🧠 5 AI Sessions, 52 AI Prompts
 
-GPT                      484 lines           █████████████████████████   100.00 % 
+GPT                      374 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.76% of written lines came from AI
-📝 Concise Prompter — average 106 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 2.62% of changed lines were hand-edited
+🤖 AI-Driven — 99.68% of written lines came from AI
+📝 Concise Prompter — average 102 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 3.36% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -94,5 +94,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 01:37:42 UTC
+ Last Updated on 28/11/2026 23:56:41 UTC
 <!--END_SECTION:waka-->
