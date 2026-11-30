@@ -50,35 +50,16 @@ Sunday                   431 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TeX                      1 hr 51 mins        ████████████████████████░   96.57 % 
-BibTeX                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  1 hr 41 mins        ██████████████████████░░░   88.40 % 
-Codex Vscode             13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 53 mins (98.68%)
-
-✍️ 311 lines written by AI, 1 lines written by hand (99.68% AI-written)
-
-🔤 953,571 Input Tokens, 162,059 Output Tokens
-
-💵 $7.76 Estimated AI Cost This Week
-
-🧠 5 AI Sessions, 52 AI Prompts
-
-GPT                      374 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 99.68% of written lines came from AI
-📝 Concise Prompter — average 102 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 3.36% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -94,5 +75,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 23:56:41 UTC
+ Last Updated on 30/11/2026 00:41:58 UTC
 <!--END_SECTION:waka-->
