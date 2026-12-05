@@ -50,33 +50,34 @@ Sunday                   431 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               1 hr 59 mins        ██████████████████░░░░░░░   70.24 % 
-Other                    41 mins             ██████░░░░░░░░░░░░░░░░░░░   24.05 % 
-Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+TypeScript               1 hr 59 mins        █████████████████░░░░░░░░   67.26 % 
+Other                    43 mins             ██████░░░░░░░░░░░░░░░░░░░   24.64 % 
+Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
+TeX                      4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 20 mins       █████████████████████░░░░   82.34 % 
-Codex Vscode             30 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
+VS Code                  2 hrs 22 mins       ████████████████████░░░░░   79.85 % 
+Codex Vscode             35 mins             █████░░░░░░░░░░░░░░░░░░░░   20.15 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 45 mins (97.13%)
+⏱ AI Coding Time: 2 hrs 53 mins (97.25%)
 
 ✍️ 291 lines written by AI, 1 lines written by hand (99.66% AI-written)
 
-🔤 1,075,087 Input Tokens, 256,223 Output Tokens
+🔤 1,204,530 Input Tokens, 275,359 Output Tokens
 
-💵 $9.72 Estimated AI Cost This Week
+💵 $10.29 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 49 AI Prompts
+🧠 11 AI Sessions, 56 AI Prompts
 
 GPT                      291 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.66% of written lines came from AI
-📝 Concise Prompter — average 80 characters per prompt
+📝 Concise Prompter — average 95 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 1.36% of changed lines were hand-edited
 ```
@@ -94,5 +95,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 03/12/2026 19:54:51 UTC
+ Last Updated on 05/12/2026 01:17:54 UTC
 <!--END_SECTION:waka-->
