@@ -50,35 +50,35 @@ Sunday                   431 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               1 hr 59 mins        ██████████████████░░░░░░░   70.24 % 
-Other                    41 mins             ██████░░░░░░░░░░░░░░░░░░░   24.05 % 
-Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+TypeScript               1 hr                ██████████████░░░░░░░░░░░   56.34 % 
+Other                    41 mins             █████████░░░░░░░░░░░░░░░░   37.91 % 
+Markdown                 6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 20 mins       █████████████████████░░░░   82.34 % 
-Codex Vscode             30 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
+VS Code                  1 hr 41 mins        ███████████████████████░░   93.38 % 
+Codex Vscode             7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 45 mins (97.13%)
+⏱ AI Coding Time: 1 hr 43 mins (95.49%)
 
-✍️ 291 lines written by AI, 1 lines written by hand (99.66% AI-written)
+✍️ 23 lines written by AI, 1 lines written by hand (95.83% AI-written)
 
-🔤 1,075,087 Input Tokens, 256,223 Output Tokens
+🔤 422,957 Input Tokens, 133,898 Output Tokens
 
-💵 $9.72 Estimated AI Cost This Week
+💵 $3.75 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 49 AI Prompts
+🧠 7 AI Sessions, 35 AI Prompts
 
-GPT                      291 lines           █████████████████████████   100.00 % 
+GPT                      23 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.66% of written lines came from AI
-📝 Concise Prompter — average 80 characters per prompt
+🤖 AI-Driven — 95.83% of written lines came from AI
+📝 Concise Prompter — average 83 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 1.36% of changed lines were hand-edited
+🚀 High AI Trust — 11.54% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -94,5 +94,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 06:15:24 UTC
+ Last Updated on 09/12/2026 03:55:36 UTC
 <!--END_SECTION:waka-->
