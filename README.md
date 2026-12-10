@@ -7,15 +7,15 @@ Welcome to my [homepage](https://pkun.life).
 
 ![](https://komarev.com/ghpvc/?username=pppppkun)
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C452%20hrs%2051%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C452%20hrs%2058%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-77%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-77%20hrs%2022%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 291.5 kB Used in GitHub's Storage 
+> 📦 292.4 kB Used in GitHub's Storage 
  > 
-> 🏆 379 Contributions in the Year 2026
+> 🏆 381 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -26,21 +26,21 @@ Welcome to my [homepage](https://pkun.life).
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                442 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.93 % 
-🌆 Daytime                987 commits         █████████░░░░░░░░░░░░░░░░   37.82 % 
-🌃 Evening                912 commits         █████████░░░░░░░░░░░░░░░░   34.94 % 
-🌙 Night                  269 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
+🌞 Morning                442 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
+🌆 Daytime                987 commits         █████████░░░░░░░░░░░░░░░░   37.79 % 
+🌃 Evening                912 commits         █████████░░░░░░░░░░░░░░░░   34.92 % 
+🌙 Night                  271 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
 Monday                   300 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-Tuesday                  334 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.80 % 
-Wednesday                391 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.98 % 
-Thursday                 306 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.72 % 
-Friday                   442 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.93 % 
-Saturday                 406 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
-Sunday                   431 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
+Tuesday                  334 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.79 % 
+Wednesday                391 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
+Thursday                 308 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
+Friday                   442 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
+Saturday                 406 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
+Sunday                   431 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
 ```
 
 
@@ -50,35 +50,35 @@ Sunday                   431 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               1 hr                ██████████████░░░░░░░░░░░   56.34 % 
-Other                    41 mins             █████████░░░░░░░░░░░░░░░░   37.91 % 
-Markdown                 6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+TypeScript               59 mins             ██████████████████████░░░   89.41 % 
+Markdown                 6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.35 % 
+Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
 
 🔥 Editors: 
-VS Code                  1 hr 41 mins        ███████████████████████░░   93.38 % 
-Codex Vscode             7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
+VS Code                  59 mins             ██████████████████████░░░   89.09 % 
+Codex Vscode             7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 43 mins (95.49%)
+⏱ AI Coding Time: 1 hr 3 mins (94.03%)
 
-✍️ 23 lines written by AI, 1 lines written by hand (95.83% AI-written)
+✍️ 126 lines written by AI, 1 lines written by hand (99.21% AI-written)
 
-🔤 422,957 Input Tokens, 133,898 Output Tokens
+🔤 353,549 Input Tokens, 123,256 Output Tokens
 
-💵 $3.75 Estimated AI Cost This Week
+💵 $4.15 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 35 AI Prompts
+🧠 3 AI Sessions, 26 AI Prompts
 
-GPT                      23 lines            █████████████████████████   100.00 % 
+GPT                      126 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 95.83% of written lines came from AI
-📝 Concise Prompter — average 83 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 11.54% of changed lines were hand-edited
+🤖 AI-Driven — 99.21% of written lines came from AI
+📝 Concise Prompter — average 82 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 8.7% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -94,5 +94,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 09/12/2026 03:55:36 UTC
+ Last Updated on 10/12/2026 07:52:39 UTC
 <!--END_SECTION:waka-->
