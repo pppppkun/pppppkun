@@ -7,19 +7,19 @@ Welcome to my [homepage](https://pkun.life).
 
 ![](https://komarev.com/ghpvc/?username=pppppkun)
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C452%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C454%20hrs%2010%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-77%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-77%20hrs%2027%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 292.4 kB Used in GitHub's Storage 
  > 
-> 🏆 381 Contributions in the Year 2026
+> 🏆 382 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 29 Public Repositories 
+> 📜 30 Public Repositories 
  > 
 > 🔑 33 Private Repositories 
  > 
@@ -50,35 +50,34 @@ Sunday                   431 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               59 mins             ██████████████████████░░░   89.41 % 
-Markdown                 6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.35 % 
-Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+Markdown                 1 hr 18 mins        █████████████████████████   99.79 % 
+Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 
 🔥 Editors: 
-VS Code                  59 mins             ██████████████████████░░░   89.09 % 
-Codex Vscode             7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
+VS Code                  1 hr 18 mins        █████████████████████████   99.15 % 
+Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 3 mins (94.03%)
+⏱ AI Coding Time: 11 mins (14.79%)
 
-✍️ 126 lines written by AI, 1 lines written by hand (99.21% AI-written)
+✍️ 103 lines written by AI, 115 lines written by hand (47.25% AI-written)
 
-🔤 353,549 Input Tokens, 123,256 Output Tokens
+🔤 227,200 Input Tokens, 45,515 Output Tokens
 
-💵 $4.15 Estimated AI Cost This Week
+💵 $3.64 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 26 AI Prompts
+🧠 3 AI Sessions, 4 AI Prompts
 
-GPT                      126 lines           █████████████████████████   100.00 % 
+GPT                      103 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.21% of written lines came from AI
-📝 Concise Prompter — average 82 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 8.7% of changed lines were hand-edited
+⚖️ Balanced with AI — 47.25% of written lines came from AI
+📝 Concise Prompter — average 176 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🔍 Hands-On Reviewer — 71.63% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -94,5 +93,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 07:52:39 UTC
+ Last Updated on 11/12/2026 09:25:12 UTC
 <!--END_SECTION:waka-->
