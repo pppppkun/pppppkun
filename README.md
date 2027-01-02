@@ -15,7 +15,7 @@ Welcome to my [homepage](https://pkun.life).
 
 > 📦 305.4 kB Used in GitHub's Storage 
  > 
-> 🏆 390 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
